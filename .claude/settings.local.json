@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__regen__list-credit-batches",
+      "mcp__regen__list-sell-orders",
+      "mcp__regen-koi__hybrid_search",
+      "mcp__regen-koi__query_code_graph",
+      "mcp__regen-koi__search_knowledge",
+      "mcp__regen__list-projects",
+      "mcp__regen-koi__search_github_docs",
+      "mcp__regen-network__analyze_market_trends",
+      "mcp__regen__list-credit-types",
+      "mcp__regen__list-classes",
+      "Bash(uv sync:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "regen-koi",
+    "regen-network",
+    "regen"
+  ]
+}

@@ -1,0 +1,9 @@
+[submodule "mcps/mcp"]
+	path = mcps/mcp
+	url = https://github.com/regen-network/mcp.git
+[submodule "mcps/regen-koi-mcp"]
+	path = mcps/regen-koi-mcp
+	url = https://github.com/gaiaaiagent/regen-koi-mcp.git
+[submodule "mcps/regen-python-mcp"]
+	path = mcps/regen-python-mcp
+	url = https://github.com/gaiaaiagent/regen-python-mcp.git

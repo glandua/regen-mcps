@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "regen-koi": {
+      "command": "node",
+      "args": ["/Users/island_catalyst/regen-mcps/mcps/regen-koi-mcp/dist/index.js"],
+      "env": {
+        "KOI_API_ENDPOINT": "https://regen.gaiaai.xyz/api/koi",
+        "JENA_ENDPOINT": "https://regen.gaiaai.xyz/api/koi/fuseki/koi/sparql"
+      }
+    },
+    "regen-network": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/island_catalyst/regen-mcps/mcps/regen-python-mcp",
+        "python",
+        "main.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/island_catalyst/regen-mcps/mcps/regen-python-mcp/src",
+        "REGEN_MCP_LOG_LEVEL": "INFO"
+      }
+    },
+    "regen": {
+      "command": "node",
+      "args": ["/Users/island_catalyst/regen-mcps/mcps/mcp/server/dist/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "description": "Regen Network MCP Server - Access to Regen Ledger blockchain data"
+    }
+  }
+}
